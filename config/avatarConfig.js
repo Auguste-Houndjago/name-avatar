@@ -1,7 +1,7 @@
 // Configuration centralisée pour les avatars DiceBear
 export const AVATAR_CONFIG = {
-  // Base URL de l'API DiceBear v7
-  BASE_URL: 'https://api.dicebear.com/7.x',
+  // Base URL de l'API DiceBear v9 (version la plus récente)
+  BASE_URL: 'https://api.dicebear.com/9.x',
   
   // Types d'avatars disponibles
   AVATAR_TYPES: {
@@ -13,8 +13,10 @@ export const AVATAR_CONFIG = {
     BOTTTS: 'bottts',
     CROODLES: 'croodles',
     CROODLES_NATURAL: 'croodles-neutral',
+    LORELEI: 'lorelei',
     MICAH: 'micah',
     MINIAVS: 'miniavs',
+    NOTIONISTS: 'notionists',
     OPEN_PEEPS: 'open-peeps',
     PERSONAS: 'personas',
     PIXEL_ART: 'pixel-art'
@@ -82,6 +84,11 @@ export const AVATAR_PAGES = {
     description: 'Create a croodles neutral avatar for your name',
     componentName: 'Croodlesnatural'
   },
+  [AVATAR_CONFIG.AVATAR_TYPES.LORELEI]: {
+    title: 'Lorelei Avatar',
+    description: 'Create a beautiful Lorelei avatar for your name',
+    componentName: 'Lorelei'
+  },
   [AVATAR_CONFIG.AVATAR_TYPES.MICAH]: {
     title: 'Micah Avatar',
     description: 'Create a micah avatar for your name',
@@ -91,6 +98,11 @@ export const AVATAR_PAGES = {
     title: 'Miniavs Avatar',
     description: 'Create a miniavs avatar for your name',
     componentName: 'Miniavs'
+  },
+  [AVATAR_CONFIG.AVATAR_TYPES.NOTIONISTS]: {
+    title: 'Notionists Avatar',
+    description: 'Create a modern Notionists avatar for your name',
+    componentName: 'Notionists'
   },
   [AVATAR_CONFIG.AVATAR_TYPES.OPEN_PEEPS]: {
     title: 'Open Peeps Avatar',
